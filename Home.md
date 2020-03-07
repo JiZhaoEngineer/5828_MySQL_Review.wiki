@@ -1,7 +1,5 @@
-# Unfinished!
 # MySQL
-![](https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/MySQL_logo_logotype-700x413.png =350x206)
-***
+<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/MySQL_logo_logotype-700x413.png" width="350" height="206" align="bottom" />
 
 #### 1. Introduction
  MySQL is an open-source relational database management system (RDMS) which is largely used on the web applications, for example,  PHP and APACHE web server. You can query, add, remove, or access data with the help of MySQL.
@@ -30,10 +28,7 @@ You can manage your data from workbench. You can also manage the data using lini
 	# choose a database
 	mysql> use <database_name>;
 ```
-<div style="float:left;border:solid 1px 000;margin:2px;"><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png"  width="200" height="260" ></div>
-
-<div style="float:left;border:solid 1px 000;margin:2px;"><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png"  width="200" height="260" ></div>
-
+<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "260" height = "260" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "260" height = "260"/>
 
 
 ***
