@@ -88,8 +88,8 @@ Now let's do some manipulate on data.
 
 | Commands |   Image  |
 | -------- | -------- |
+| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png"  height = "100"/>|
 | truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png"  height = "200"/>|
-| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png"  height = "200"/>|
 
 ###### 3.2.4 Select
 ```
