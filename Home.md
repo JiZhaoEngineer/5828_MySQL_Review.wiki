@@ -31,7 +31,7 @@ You can manage your data from workbench. You can also manage the data using lini
 	mysql> use <database_name>;
 ```
 <center class="half">
-    <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/2-show%20databases%3B.png" width = "190" height="250" alt="show databases" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "260" height="250" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "230" height="250" />
+    <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "260" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "230" />
 
 ***
 ##### 3.2 Table
