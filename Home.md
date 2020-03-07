@@ -61,7 +61,7 @@ Now let's do some manipulate on data.
 ```
 | Commands |   Image  |
 | -------- | -------- |
-| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/15-3-insert%20%26%20check%20table.png" width = "250" height = "200" />|
+| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/15-3-insert%20%26%20check%20table.png"/>|
 
 ###### 3.2.2 Update
 ```
@@ -71,7 +71,7 @@ Now let's do some manipulate on data.
 ```
 | Commands |   Image  |
 | -------- | -------- |
-| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/16-update%20%26%20check%20table.png" width = "250" height = "200" />|
+| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/16-update%20%26%20check%20table.png"/>|
 
 ###### 3.2.3 Remove
 ```
@@ -80,17 +80,17 @@ Now let's do some manipulate on data.
 	# Removing all data from table
 	mysql>  truncate <table_name>; 
 ```
+> ```
+>        truncate vs delete
+>        1. The TRUNCATE TABLE statement removes all the rows from a table, but the table structure and its > columns, constraints, indexes, and so on remain intact.
+>        2. DELETE lets you filter which rows to be deleted based upon an optional WHERE clause, whereas TRUNCATE > TABLE doesn't support WHERE clause it just removes all the rows.
+> ```
+> cite from [sql_tutorial](https://www.tutorialrepublic.com/sql-tutorial/sql-truncate-table-statement.php)
 
-```
-        truncate vs delete
-        1. truncate: The TRUNCATE TABLE statement removes all the rows from a table, but the table structure and         its columns, constraints, indexes, and so on remain intact.
-        2. Delete: DELETE lets you filter which rows to be deleted based upon an optional WHERE clause, whereas TRUNCATE TABLE doesn't support WHERE clause it just removes all the rows.
-        > cite from [sql_tutorial](https://www.tutorialrepublic.com/sql-tutorial/sql-truncate-table-statement.php)
-```
 | Commands |   Image  |
 | -------- | -------- |
-| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />|
-| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png" width = "250" height = "200" />|
+| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png"/>|
+| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png"/>|
 
 ###### 3.2.4 Select
 ```
@@ -99,7 +99,7 @@ Now let's do some manipulate on data.
 ```
 | Commands |   Image  |
 | -------- | -------- |
-| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />|
+| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/18-select.png" />|
 
 
 ----
