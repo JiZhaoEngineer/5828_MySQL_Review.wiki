@@ -98,7 +98,7 @@ Now let's do some manipulate on data.
 ```
 | Commands |   Image  |
 | -------- | -------- |
-| select | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/18-select.png" height = "80"/>|
+| select | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/18-select.png" height = "120"/>|
 
 
 ----
