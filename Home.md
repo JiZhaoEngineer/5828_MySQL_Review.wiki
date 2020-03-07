@@ -1,0 +1,69 @@
+# Unfinished!
+# MySQL
+![](https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/MySQL_logo_logotype-700x413.png)
+***
+
+#### 1. Introduction
+ MySQL is an open-source relational database management system (RDMS) which is largely used on the web applications, for example,  PHP and APACHE web server. You can query, add, remove, or access data with the help of MySQL.
+> ###### SQL vs MySQL
+> - Structured Query Language (**SQL**) is a language that is created to manage relational databases. You can add, retrieve, remove, or access data within a particular database with the help of SQL.
+> - MySQL, on the other hand, is an open-source software which is based on the SQL language. 
+> cite from [SQL vs. MySQL](https://mythemeshop.com/)         
+----
+#### 2. Install
+1. Mac
+	1. [Download MySQL server](https://dev.mysql.com/downloads/mysql/) and choose macOS
+	2. [Down load MySQL workbench](https://dev.mysql.com/downloads/workbench/). Graphical tool that connect to the server and manage the database
+2. Windows
+	1. [Download MySQL server](https://dev.mysql.com/downloads/mysql/) and choose Microsoft Windows. 
+	2. MySQL workbench will be installed by default.
+----
+#### 3. Data Manipulation
+You can manage your data from workbench. You can also manage the data using linix commands. The following will be some linux commands to help you manage your data.
+##### 3.1 Database
+```
+	# check you databases
+	mysql> show databases;
+	# create and remove data
+	mysql> create database <database_name>;
+	mysql> drop database <database_name>;
+	# choose a database
+	mysql> use <database_name>;
+```
+<center class="half">
+    <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/2-show%20databases%3B.png" width = "190" height="250" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "260" height="250" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "230" height="250" />
+
+***
+##### 3.2 Table
+Table is under database. If you want to manage your data, you need to use table.
+```
+	# create table
+	mysql> create table <table_name>;
+	# remove table
+	mysql>  drop table <table_name>;
+	# rename table
+	mysql>  rename table <old_name> to <new_name>;
+```
+Now let's do some manipulate on data.
+##### 3.3 Insert data
+```
+	# Insert values and check table 
+	mysql> insert into  <table_name> values
+	mysql> select * from <table_name>;
+```
+##### 3.4 Remove data
+```
+	# Removing all data from table
+	mysql>  truncate <table_name>; 
+```
+----
+#### 4. References
+
+
+
+
+
+
+
+
+Author: Ji Zhao (Team 7)
