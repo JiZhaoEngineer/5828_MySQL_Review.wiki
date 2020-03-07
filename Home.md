@@ -54,7 +54,7 @@ Now let's do some manipulate on data.
 	mysql> select * from <table_name>;
 ```
 <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/10-insert%20and%20select%20to:from%20table.png" width = "250" height = "200" />
----
+----
 > insert values to table
 ----
 ##### 3.4 Remove data
@@ -63,6 +63,7 @@ Now let's do some manipulate on data.
 	mysql>  truncate <table_name>; 
 ```
 <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />
+----
 ```
         truncate vs delete
         1. truncate: The TRUNCATE TABLE statement removes all the rows from a table, but the table structure and         its columns, constraints, indexes, and so on remain intact.
