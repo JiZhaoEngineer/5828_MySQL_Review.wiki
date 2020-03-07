@@ -1,6 +1,6 @@
 # Unfinished!
 # MySQL
-![](https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/MySQL_logo_logotype-700x413.png  width = "350" height="206")
+![](https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/MySQL_logo_logotype-700x413.png =350x206)
 ***
 
 #### 1. Introduction
@@ -30,8 +30,11 @@ You can manage your data from workbench. You can also manage the data using lini
 	# choose a database
 	mysql> use <database_name>;
 ```
-<center class="half">
-    <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "260" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "230" />
+<div style="float:left;border:solid 1px 000;margin:2px;"><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png"  width="200" height="260" ></div>
+
+<div style="float:left;border:solid 1px 000;margin:2px;"><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png"  width="200" height="260" ></div>
+
+
 
 ***
 ##### 3.2 Table
