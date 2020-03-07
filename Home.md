@@ -47,7 +47,7 @@ Table is under database. If you want to manage your data, you need to use table.
 | Commands |   Image  |
 | -------- | -------- |
 | create table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/7-create%20%26%20show%20tables.png" width = "280" height = "200" />|
-| remove table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/8-drop%20%26%20show%20tables.png" width = "500" height = "200"/> |
+| remove table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/8-drop%20%26%20show%20tables.png" width = "500" height = "100"/> |
 | rename table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/9-rename%20%26%20show%20tables.png" width = "300" height = "200" />|
 
 Now let's do some manipulate on data.
@@ -88,8 +88,8 @@ Now let's do some manipulate on data.
 
 | Commands |   Image  |
 | -------- | -------- |
-| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png"  height = "100"/>|
-| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png"  height = "200"/>|
+| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png"  height = "200"/>|
+| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png"  height = "100"/>|
 
 ###### 3.2.4 Select
 ```
