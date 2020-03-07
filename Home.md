@@ -102,7 +102,9 @@ Now let's do some manipulate on data.
 
 
 ----
-#### 4. References
+#### 4. Links/References
+4.1 [MySQL Tutorial] (https://www.mysqltutorial.org/)
+4.2 [MySQL Tutorial for Beginners - video](https://www.youtube.com/watch?v=7S_tz1z_5bA)
 
 
 
