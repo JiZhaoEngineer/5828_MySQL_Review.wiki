@@ -33,11 +33,7 @@ You can manage your data from workbench. You can also manage the data using lini
 | create database | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "300" height = "260" />|
 | remove database | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "260" height = "260"/>|
 
-<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/3-create%20%26%20show%20databases.png" width = "300" height = "260" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/4-drop%20%26%20show.png" width = "260" height = "260"/>
-> create database&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;remove database
 
-
-***
 ##### 3.2 Table
 Table is under database. If you want to manage your data, you need to use table.
 ```
@@ -48,33 +44,64 @@ Table is under database. If you want to manage your data, you need to use table.
 	# rename table
 	mysql>  rename table <old_name> to <new_name>;
 ```
-<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/7-create%20%26%20show%20tables.png" width = "250" height = "200" /><img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/8-drop%20%26%20show%20tables.png" width = "200" height = "200"/> <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/9-rename%20%26%20show%20tables.png" width = "250" height = "200" />
-> create table&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;remove table&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rename table
+| Commands |   Image  |
+| -------- | -------- |
+| create table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/7-create%20%26%20show%20tables.png" width = "250" height = "200" />|
+| remove table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/8-drop%20%26%20show%20tables.png" width = "200" height = "200"/> |
+| rename table | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/9-rename%20%26%20show%20tables.png" width = "250" height = "200" />|
 
 Now let's do some manipulate on data.
-##### 3.3 Insert data
+###### 3.2.1 Insert
 ```
 	# Insert values and check table 
-	mysql> insert into  <table_name> values
+	mysql> insert into  <table_name> (column1, column2... ) values (value1, value2,...);
+	# Insert values to all columns 
+	mysql> insert into  <table_name> values (value1, value2,...);
 	mysql> select * from <table_name>;
 ```
-<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/10-insert%20and%20select%20to:from%20table.png" width = "250" height = "200" />
-----
-> insert values to table
-----
-##### 3.4 Remove data
+| Commands |   Image  |
+| -------- | -------- |
+| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/15-3-insert%20%26%20check%20table.png" width = "250" height = "200" />|
+
+###### 3.2.2 Update
 ```
+	# update values and check table 
+	mysql> update <table_name> set <column> = <updated_value> where expression;
+	mysql> select * from <table_name>;
+```
+| Commands |   Image  |
+| -------- | -------- |
+| insert values | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/16-update%20%26%20check%20table.png" width = "250" height = "200" />|
+
+###### 3.2.3 Remove
+```
+	# delete data from table
+	mysql>  delete from <table_name> where expression; 
 	# Removing all data from table
 	mysql>  truncate <table_name>; 
 ```
-<img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />
-----
+
 ```
         truncate vs delete
         1. truncate: The TRUNCATE TABLE statement removes all the rows from a table, but the table structure and         its columns, constraints, indexes, and so on remain intact.
         2. Delete: DELETE lets you filter which rows to be deleted based upon an optional WHERE clause, whereas TRUNCATE TABLE doesn't support WHERE clause it just removes all the rows.
         > cite from [sql_tutorial](https://www.tutorialrepublic.com/sql-tutorial/sql-truncate-table-statement.php)
 ```
+| Commands |   Image  |
+| -------- | -------- |
+| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />|
+| delete | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/17-delete%20%26%20check%20table.png" width = "250" height = "200" />|
+
+###### 3.2.4 Select
+```
+	# query data
+	mysql>  elect <column1>,<column2>,… from <table_name> where expression; 
+```
+| Commands |   Image  |
+| -------- | -------- |
+| truncate | <img src="https://github.com/JiZhaoEngineer/5828_MySQL_Review/blob/master/mysql_review_image/11-truncate%20%26%20show%20tables.png" width = "250" height = "200" />|
+
+
 ----
 #### 4. References
 
