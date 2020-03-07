@@ -104,7 +104,7 @@ Now let's do some manipulate on data.
 ----
 #### 4. Links/References
 The review gives some basic operations on MySQL, e.g. insert, update, delete, and select. You can learn more, like  joining tables, grouping data, and triggers from the website below.
-- [MySQL Tutorial] (https://www.mysqltutorial.org/)
+- [MySQL Tutorial](https://www.mysqltutorial.org/)
 - [MySQL Tutorial for Beginners - video](https://www.youtube.com/watch?v=7S_tz1z_5bA)
 
 
