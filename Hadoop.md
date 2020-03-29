@@ -5,7 +5,7 @@ Hadoop is an Apache open-source framework that could distributed process large d
 
 ### 2. Modules
 There are four main modules in Hadoop: Hadoop Common, Hadoop Distributed File System (HDFS), Hadoop YARN, Hadoop MapReduce.
-1.  #Hadoop Common# has a set of libraries and utilities that supports other Hadoop Models. 
+1.  ***Hadoop Common*** has a set of libraries and utilities that supports other Hadoop Models. 
 2.  Hadoop YARN is a platform that split up the job schedule and resource management into separate daemons across cluster environment. The key elements include a global ResourceManager (RM), NodeManager (NM) and per-application ApplicationMaster (AM). The ResourceManager and the NodeManager form the data-computation framework. The per-application ApplicationMaster negotiates resources from the ResourceManager and working with the NodeManager(s) to execute and monitor the tasks.
 3.  The core of Apache Hadoop consists of a storage prat and a processing part, which is HDFS and MapReduce separately.
 	1. HDFS is highly fault-tolerant and deployed on low-cost hardware. It stores files in redundant fashion to rescue the system from possible data losses, thus, it is a highly fault tolerance system. HDFS provides access to application data and manages how data files are divided and store across cluster.
