@@ -20,7 +20,7 @@ There are four main modules in Hadoop: Hadoop Common, Hadoop Distributed File Sy
 		1. Hadoop MapReduce splits that vast amounts of input data into independent smaller blocks by Map tasks and processes the data blocks parallel on large clusters by Reduce tasks. The output of maps is the input of reduce tasks. The tasks are monitored and can be re-executed when failed.The Mapper and Reducer are interface of MapReduce. Mapper formats data into intermediate key-value pairs and assigns them to Reducer. Reducer reduces the intermediate values which share a key to a smaller set.
 	3. The HDFS in Hadoop is not restricted to MapReduce jobs. It can be used for other applications. For example, [HBase database system](https://hbase.apache.org/), [Hive data warehouse system](https://hive.apache.org/), [spark streaming](https://spark.apache.org/).
 
-#### 4. Links/References
+### 3. Links/References
 - [Apache Hadoop](http://hadoop.apache.org/)
 - [HDFS](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
 - [MapReduce](https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html)
